@@ -8,11 +8,11 @@ The advisories below were found and proven by [pokayoke](https://pokayoke.sh), o
 
 ## Security advisories
 
-Advisories published by maintainers that credit this account, as reporter or, where marked, as analyst, and vendor notices that name EZO Labs Security.
+Advisories published by maintainers that credit this account, as reporter or, where marked, as analyst, including an accepted finder credit recorded as finder, and vendor notices that name EZO Labs Security.
 
 <p>
   <img src="https://img.shields.io/badge/114%20credited%20advisories-3b6ef6?style=flat" alt="114 credited advisories" height="28">&nbsp;
-  <img src="https://img.shields.io/badge/highest%20severity%20critical%2010.0-e5534b?style=flat" alt="highest severity critical 10.0" height="28">&nbsp;
+  <img src="https://img.shields.io/badge/highest%20severity%20critical%209.9-e5534b?style=flat" alt="highest severity critical 9.9" height="28">&nbsp;
   <a href="https://ezolabs.net/security"><img src="https://img.shields.io/badge/security%20page-30363d?style=flat" alt="security page" height="28"></a>
 </p>
 
